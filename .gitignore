@@ -6,3 +6,4 @@ venv/
 checkpoint.pth
 *.pth
 Cat_Dog_data/
+Cat_Dog_data.zip
