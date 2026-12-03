@@ -1,0 +1,8 @@
+# Pinned to the versions used to execute these notebooks.
+# Python 3.12.3, Linux x86_64, CPU. The PyPI wheels were torch 2.15.0+cu132
+# and torchvision 0.29.2+cu132; torch.cuda.is_available() was False.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
